@@ -6,10 +6,14 @@
 
 ![Activity diagram](https://github.com/EAFIT-Ingenieria-Software/HotelSuite/assets/85181687/0855bd87-d899-4548-abf4-e82bee479368)
 
+## Sequence diagram
+
+![Sequence diagram](https://github.com/EAFIT-Ingenieria-Software/HotelSuite/assets/85181687/05947977-7173-479a-a971-2b4f9fefc334)
+
 ## Architecture diagram
 
 ![Architecture diagram](https://github.com/EAFIT-Ingenieria-Software/HotelSuite/assets/85181687/836c2051-4742-4cdc-abf7-be46915b71e1)
 
 ## Class diagram
 
-![Class diagram](https://github.com/EAFIT-Ingenieria-Software/HotelSuite/assets/85181687/dbe4ae41-4a63-4fb1-9b5c-9c8a884979ff)
+![Class diagram](https://github.com/EAFIT-Ingenieria-Software/HotelSuite/assets/85181687/2ce78f77-633a-4fc1-a9d4-9c32abab4a77)
