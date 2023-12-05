@@ -1,6 +1,6 @@
-## structural and dynamic scheme
+## Structural and dynamic scheme
 
-![Structural and dynamic scheme](https://github.com/EAFIT-Ingenieria-Software/HotelSuite/assets/85181687/0ce983fe-e01a-4775-be9e-f1e8257c4978)
+![Structural and dynamic scheme](https://github.com/EAFIT-Ingenieria-Software/HotelSuite/assets/85181687/c82c3bfa-7c0e-4ef1-9e56-cf54276634e9)
 
 ## State diagram
 
@@ -12,12 +12,17 @@
 
 ## Sequence diagram
 
-![Sequence diagram](https://github.com/EAFIT-Ingenieria-Software/HotelSuite/assets/85181687/05947977-7173-479a-a971-2b4f9fefc334)
+![Sequence diagram](https://github.com/EAFIT-Ingenieria-Software/HotelSuite/assets/85181687/b1261d97-2770-482e-9f72-2413d229d8c9)
+
+## Class diagram
+
+![Class diagram](https://github.com/EAFIT-Ingenieria-Software/HotelSuite/assets/85181687/2ce78f77-633a-4fc1-a9d4-9c32abab4a77)
 
 ## Architecture diagram
 
 ![Architecture diagram](https://github.com/EAFIT-Ingenieria-Software/HotelSuite/assets/85181687/836c2051-4742-4cdc-abf7-be46915b71e1)
 
-## Class diagram
+## Deployment diagram
 
-![Class diagram](https://github.com/EAFIT-Ingenieria-Software/HotelSuite/assets/85181687/2ce78f77-633a-4fc1-a9d4-9c32abab4a77)
+![Deployment_diagram](https://github.com/EAFIT-Ingenieria-Software/HotelSuite/assets/85181687/305a60f0-67bd-4992-a0eb-372ca18dc2e9)
+
