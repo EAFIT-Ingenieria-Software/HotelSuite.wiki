@@ -1,3 +1,7 @@
+## structural and dynamic scheme
+
+![Structural and dynamic scheme](https://github.com/EAFIT-Ingenieria-Software/HotelSuite/assets/85181687/0ce983fe-e01a-4775-be9e-f1e8257c4978)
+
 ## State diagram
 
 ![State diagram](https://github.com/EAFIT-Ingenieria-Software/HotelSuite/assets/85181687/27ddd1cd-0df0-4a71-b953-ae0c1b7dba08)
