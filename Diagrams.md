@@ -2,7 +2,7 @@
 
 [Layout](https://github.com/EAFIT-Ingenieria-Software/HotelSuite-Layouts/blob/main/Structural_and_dynamic_scheme.drawio)
 
-![Structural and dynamic scheme](https://github.com/EAFIT-Ingenieria-Software/HotelSuite/assets/85181687/c82c3bfa-7c0e-4ef1-9e56-cf54276634e9)
+![Structural and dynamic scheme](https://github.com/EAFIT-Ingenieria-Software/HotelSuite/assets/85181687/370d5728-e9a9-4008-94ab-db2f11ce5292)
 
 ## State diagram
 
@@ -26,13 +26,13 @@
 
 [Layout](https://github.com/EAFIT-Ingenieria-Software/HotelSuite-Layouts/blob/main/Class_diagram.drawio)
 
-![Class diagram](https://github.com/EAFIT-Ingenieria-Software/HotelSuite/assets/85181687/2ce78f77-633a-4fc1-a9d4-9c32abab4a77)
+![Class diagram](https://github.com/EAFIT-Ingenieria-Software/HotelSuite/assets/85181687/f3cfa953-f283-48e0-999d-f6a55092a3c0)
 
 ## Architecture diagram
 
 [Layout](https://github.com/EAFIT-Ingenieria-Software/HotelSuite-Layouts/blob/main/Architecture_diagram.drawio)
 
-![Architecture diagram](https://github.com/EAFIT-Ingenieria-Software/HotelSuite/assets/85181687/836c2051-4742-4cdc-abf7-be46915b71e1)
+![Architecture diagram](https://github.com/EAFIT-Ingenieria-Software/HotelSuite/assets/85181687/a9d137b7-2485-49f1-a6e8-0b4a928afd2e)
 
 ## Deployment diagram
 
