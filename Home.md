@@ -6,8 +6,8 @@ _Developing a software solution for a hotel. The main objective of the system is
 
 ## Index
 
-- [Diagrams](https://github.com/EAFIT-Ingenieria-Software/HotelSuite/wiki/Diagrams)
 - [Requirements](https://github.com/EAFIT-Ingenieria-Software/HotelSuite/wiki/Requirements)
-- [Use cases](https://github.com/EAFIT-Ingenieria-Software/HotelSuite/wiki/Use-case)
 - [User stories](https://github.com/EAFIT-Ingenieria-Software/HotelSuite/wiki/User-Stories)
+- [Diagrams](https://github.com/EAFIT-Ingenieria-Software/HotelSuite/wiki/Diagrams)
+- [Use cases](https://github.com/EAFIT-Ingenieria-Software/HotelSuite/wiki/Use-case)
 - [Layouts](https://github.com/EAFIT-Ingenieria-Software/HotelSuite-Layouts)
