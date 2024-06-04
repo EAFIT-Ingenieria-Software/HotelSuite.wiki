@@ -1,4 +1,4 @@
-Functional Requirements
+* **Functional Requirements**
 
 * **US1**: Search room
   * *Description:* As a user, I want to search and to find rooms based on dates, location, and other Criteria.
@@ -25,7 +25,7 @@ Functional Requirements
     * Users should be able to select rooms based on their preferences.
 
 * **US5**: Loggin
-  * *Description:*As a user, I want to register an account, log in to access personalized features, and log out securely when I'm done using the application.
+  * *Description:* As a user, I want to register an account, log in to access personalized features, and log out securely when I'm done using the application.
   * *Acceptance Criteria*
     * Users should be able to register with a valid email address.
     * Users should log in securely with a password.
@@ -67,7 +67,7 @@ Functional Requirements
     * The manager should be able to view all reviews.
     * Changes made by the manager should be reflected in the system immediately.
 
-Non-functional Requirements
+* **Non-functional Requirements**
 
 * **US10**:Include Usability and navegability
   * *Description:* As a user, I want the system to have a user-friendly interface so that I can easily navigate through the application and make reservations without confusion.
