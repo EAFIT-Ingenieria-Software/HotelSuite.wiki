@@ -1,4 +1,4 @@
-* **Functional Requirements**
+**Functional Requirements**
 
 * **US1**: Search room
   * *Description:* As a user, I want to search and to find rooms based on dates, location, and other Criteria.
