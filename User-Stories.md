@@ -58,7 +58,8 @@ Functional Requirements
     * The manager should be able to view all reservations.
     * Changes made by the manager should be reflected in the system immediately.
 
-* **US9**: As a manager, I want to have the ability to add, edit, and delete reviews to manage user feedback and maintain the reputation of the hotel.
+* **US9**: Manage reviews
+  * *Description:* As a manager, I want to have the ability to add, edit, and delete reviews to manage user feedback and maintain the reputation of the hotel.
   * *Acceptance Criteria*
     * The manager should be able to add new reviews to the system.
     * The manager should be able to edit existing reviews.
@@ -69,13 +70,13 @@ Functional Requirements
 Non-functional Requirements
 
 * **US10**:Include Usability and navegability
-As a user, I want the system to have a user-friendly interface so that I can easily navigate through the application and make reservations without confusion.
+  * *Description:* As a user, I want the system to have a user-friendly interface so that I can easily navigate through the application and make reservations without confusion.
   * *Acceptance Criteria*
     * The interface should be visually appealing and easy to navigate.
     * Users should be able to find necessary information within a few clicks.
 
 * **US11**: Generate Availability
- * *Description:* As a user, I want the system to show the status of rooms to avoid conflicts in my reservation and ensure real-time availability.
+  * *Description:* As a user, I want the system to show the status of rooms to avoid conflicts in my reservation and ensure real-time availability.
   * *Acceptance Criteria*
     * The system should show the status of rooms as available or unavailable.
     * The system should update the status of rooms in real-time.
