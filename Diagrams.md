@@ -1,3 +1,6 @@
+## Agile Artifacts
+![User story mapping](https://github.com/user-attachments/assets/64e5a8bb-b0a9-482c-a976-6cd76cd69fca)
+
 ## Pre-conceptual schemas
 [Video](https://www.youtube.com/watch?v=buWoROQMwxc&t=1s)
 [Group](https://www.linkedin.com/groups/12461017/)
