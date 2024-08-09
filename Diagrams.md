@@ -6,6 +6,7 @@
 [Video](https://www.youtube.com/watch?v=buWoROQMwxc&t=1s)
 [Group](https://www.linkedin.com/groups/12461017/)
 [Layout](https://github.com/EAFIT-Ingenieria-Software/HotelSuite-Layouts/blob/main/Structural_and_dynamic_scheme.drawio)
+[Templates](https://github.com/panorenac/PCS-Templates)
 
 # Diagrams
 ![Pre-conceptual schema](https://github.com/EAFIT-Ingenieria-Software/HotelSuite/assets/85181687/370d5728-e9a9-4008-94ab-db2f11ce5292)
