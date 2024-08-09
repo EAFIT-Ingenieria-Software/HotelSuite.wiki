@@ -1,10 +1,10 @@
 ## Pre-conceptual schemas
 [Video](https://www.youtube.com/watch?v=buWoROQMwxc&t=1s)
 [Group](https://www.linkedin.com/groups/12461017/)
-[Layout](https://github.com/EAFIT-Ingenieria-Software/HotelSuite-Layouts/blob/main/Structural_and_dynamic_scheme.drawio)
+[Layout](https://github.com/EAFIT-Ingenieria-Software/HotelSuite-Layouts/blob/main/PCSexample.drawio)
 [Templates](https://github.com/panorenac/PCS-Templates)
 
-![Pre-conceptual schema](https://github.com/EAFIT-Ingenieria-Software/HotelSuite/assets/85181687/370d5728-e9a9-4008-94ab-db2f11ce5292)
+![Pre-conceptual schema](https://github.com/user-attachments/assets/2eb4c0b0-a6e7-45e3-a618-db5e7f0ff3ca)
 
 ## State diagram
 
